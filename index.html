@@ -31,13 +31,14 @@
 </header>
 
 <main>
-    <section class="hero" id="inicio">
+   <section class="hero" id="inicio">
 
+    <div class="hero-container">
+
+        <!-- LADO ESQUERDO: APRESENTAÇÃO -->
         <div class="hero-content">
 
-            <p class="hero-subtitle">
-                OLÁ, MEU NOME É
-            </p>
+            <p class="hero-subtitle">PORTFÓLIO</p>
 
             <h1>Victor Kenzo.</h1>
 
@@ -64,7 +65,32 @@
 
         </div>
 
-    </section>
+        <!-- LADO DIREITO: CARROSSEL -->
+        <div class="hero-carousel">
+
+    <div class="carousel-track">
+
+        <img src="images/dino.jpg" alt="Projeto em destaque 1">
+
+    <img src="images/bola espada.jpg" alt="Projeto em destaque 2">
+
+    <img src="images/bola martelo.jpg" alt="Projeto em destaque 3">
+
+    </div>
+
+    <button class="carousel-btn prev" aria-label="Imagem anterior">
+        ❮
+    </button>
+
+    <button class="carousel-btn next" aria-label="Próxima imagem">
+        ❯
+    </button>
+
+</div>
+
+    </div>
+
+</section>
     
 <section class="about" id="sobre">
 
@@ -152,15 +178,118 @@
                 <h3>CSS3</h3>
                 <p>Estilização de interfaces.</p>
             </div>
-            *ainda aprendendo
+
+        </div>
+
+<section class="projects" id="projetos">
+
+    <div class="projects-content">
+
+        <p class="section-subtitle">
+            03 — MEUS PROJETOS
+        </p>
+
+        <h2>Projetos em destaque</h2>
+
+        <p class="projects-description">
+            Alguns dos projetos que desenvolvi durante
+            minha jornada de aprendizado.
+        </p>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-image">
+                    🎮
+                </div>
+
+                <div class="project-info">
+                    <h3>Projeto Unity</h3>
+
+                    <p>
+                        Um jogo desenvolvido utilizando
+                        a Unity, explorando mecânicas e
+                        programação.
+                    </p>
+
+                    <span>Unity</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    💻
+                </div>
+
+                <div class="project-info">
+                    <h3>Projeto JavaScript</h3>
+
+                    <p>
+                        Um projeto criado para praticar
+                        lógica de programação e
+                        interatividade.
+                    </p>
+
+                    <span>JavaScript</span>
+                </div>
+            </div>
 
         </div>
 
     </div>
 
 </section>
+
+
+    </div>
+
+</section>
+
+<section class="contact" id="contato">
+
+    <div class="contact-content">
+
+        <p class="section-subtitle">
+            04 — CONTATO
+        </p>
+
+        <h2>Vamos conversar?</h2>
+
+        <p class="contact-description">
+            Estou sempre aberto a aprender, trocar ideias
+            e conhecer novas oportunidades na área de tecnologia.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="https://github.com/vtgamer7003-afk"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="mailto:seuemail@gmail.com">
+                E-mail
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
  
 </main>
+
+<footer class="footer">
+
+    <p>© 2026 Victor Kenzo. Todos os direitos reservados.</p>
+
+    <a href="#inicio">Voltar ao topo ↑</a>
+
+</footer>
+
 
     <script src="script.js"></script>
 </body>
